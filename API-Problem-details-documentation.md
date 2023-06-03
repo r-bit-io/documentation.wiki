@@ -2,3 +2,4 @@ This page is used for documenting [problem details types](https://www.rfc-editor
 
 ### AddLink.Name.Null:
 ### UpdateLink.Name.IsEmpty:
+### UpdateLink.Link.NotFound:
