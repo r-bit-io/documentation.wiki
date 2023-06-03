@@ -1,3 +1,4 @@
 This page is used for documenting [problem details types](https://www.rfc-editor.org/rfc/rfc7807) for Rbit.io API. 
 
 ### AddLink.Name.Null:
+### UpdateLink.Name.IsNull:
