@@ -3,3 +3,4 @@ This page is used for documenting [problem details types](https://www.rfc-editor
 ### AddLink.Name.Null:
 ### UpdateLink.Name.IsEmpty:
 ### Link.NotFound:
+### ReorderLink.NewOrder.OutOfRange
