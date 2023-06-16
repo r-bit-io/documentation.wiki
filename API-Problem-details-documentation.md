@@ -5,3 +5,4 @@ This page is used for documenting [problem details types](https://www.rfc-editor
 ### Link.NotFound:
 ### ReorderLink.NewOrder.OutOfRange:
 ### CreateProfile.Username.IsEmpty:
+### Profile.AlreadyExists
